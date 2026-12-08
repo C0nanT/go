@@ -65,7 +65,7 @@ Run formatting, static analysis, tests, and a quick CLI smoke check:
 gofmt -w .
 go vet ./...
 go test ./...
-go run . route:list
+laravel route:list
 ```
 
 Fix any remaining compilation errors, vet warnings, or failing tests caused by the upgrade until everything passes cleanly.
